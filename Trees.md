@@ -1,4 +1,4 @@
-#Trees (Binary and Binary Search)
+#Trees
 
 ## Common Terminology for Trees:
 *Node - Individual item/data that makes up the data structure
@@ -18,6 +18,8 @@
 
 ### Depth First
 * Traverses the depth(height) of the tree
+* The biggest difference between the following three traversal strategies is when you are looking at the root node.
+
 1) Preorder: Root, Left, Right
 ````
 ALGORITHM PreOrder(root)
@@ -44,7 +46,7 @@ ALGORITHM PreOrder(node)
     if node.RightChild is not NULL
         PreOrder(node.RightChild)
 ````
-** When the first root is encountered the value of the root will be output to the console, the program will look for root.LeftChild and root.RightChild (these will be false and will end the execution of the method call), the root Node will 'pop' off the call stack, and the root will be assigned to the Node 'above' it. Subsequent roots will check for children depending on what has been run on it so far.
+* When the first root is encountered the value of the root will be output to the console, the program will look for root.LeftChild and root.RightChild (these will be false and will end the execution of the method call), the root Node will 'pop' off the call stack, and the root will be assigned to the Node 'above' it. Subsequent roots will check for children depending on what has been run on it so far.
 
 2) Inorder: Left, Root, Right
 ````
@@ -76,6 +78,40 @@ ALGORITHM PostOrder(node)
 ````
 * Recursion is the most common traversal strategy. Relies on the call stack to navigate back up the tree once at the end.
 
-
 ### Breadth First
-*
+* Iterates through the tree by going through each level of the tree node by node.
+* Leverages a queue to traverse the width or breadth of the tree.
+````
+ALGORITHM BreadthFirst(root)
+//INPUT <-- root node
+// OUTPUT <-- front node of queue to console
+
+    Queue breadth <-- new Queue()
+	breadth.Enqueue(root)
+		
+	while breadth.Peek
+	    Node front = breadth.Dequeue()
+		OUTPUT <-- front.Value
+
+		if front.LeftChild is not null
+			breadth.Enqueue(front.LeftChild)
+
+		if front.RightChild is not NULL
+			breadth.Enqueue(front.RightChild)
+````
+## Binary Tree
+* Contain no more than two children.
+* No specific sorting order.
+* Nodes can be added wherever space allows.
+
+### Adding a node
+* It doesn't matter where a new node is placed since there is no structure for where to put a node.
+* Can fill all 'child' spots from the top down. This would leverage breadth first traversal by finding the first node without two child nodes and then inserting. Preference on filling left to right.
+* If you would like to put the node in a certain location, reference the new node and its new parent node
+
+### Big O
+* Time: O(n) since there is no structure or organization. Worst case scenario is searching the entire tree for the specified value or the desired place to insert a new node.
+* Space: O(w) 'w' being the largest width of the tree. Worst case scenario the queue will contain all of the nodes at the tree's widest point. A 'perfect' binary tree would have a maximum width of 2^(H-1) where 'H' is the height of the tree. The height can be calculated as lg(n).
+
+## Binary Search Trees
+* 
