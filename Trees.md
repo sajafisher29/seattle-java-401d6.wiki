@@ -1,5 +1,3 @@
-# Trees
-
 ## Common Terminology for Trees:
 * Node - Individual item/data that makes up the data structure
 * Root - First/top Node in a tree
@@ -114,4 +112,13 @@ ALGORITHM BreadthFirst(root)
 * Space: O(w) 'w' being the largest width of the tree. Worst case scenario the queue will contain all of the nodes at the tree's widest point. A 'perfect' binary tree would have a maximum width of 2^(H-1) where 'H' is the height of the tree. The height can be calculated as lg(n).
 
 ## Binary Search Trees
-* 
+* Type of tree with structure, organized so all values smaller than the root are placed to the left, all larger to the right.
+
+### Searching a BST
+* Searching is quick since you can compare the desired node to the root of the tree. Comparing these values will determine the direction to traverse. 
+* Search with a while loop with a condition to keep it running until it hits a leaf. Should be able to find the desired node within the height of the tree (root to leaf).
+
+### Big O
+* Insertion and search is O(h) with the full 'height' of the tree being the worst case scenario.
+* A balanced tree will have a height of lg(n). Worst case scenario of an unbalanced tree will have a height of n.
+* Space: O(1) as the search does not allocate any additional space.
