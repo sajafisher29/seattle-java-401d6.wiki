@@ -31,6 +31,7 @@ ALGORITHM PreOrder(root)
         PreOrder(root.RightChild)
 }
 ````
+````
 ALGORITHM PreOrder(node)
 // INPUT <-- root Node
 // OUTPUT <-- preorder output of tree nodes
