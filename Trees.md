@@ -1,13 +1,13 @@
-#Trees
+# Trees
 
 ## Common Terminology for Trees:
-*Node - Individual item/data that makes up the data structure
-*Root - First/top Node in a tree
-*Left Child - The node positioned to the left of the root
-*Right Child - The node positioned to the right of the root
-*Edge - The link between two nodes
-*Leaf - The node that does not contain either a left child or a right child node
-*Height - Determined by the number of edges from the root to the bottom-most node
+* Node - Individual item/data that makes up the data structure
+* Root - First/top Node in a tree
+* Left Child - The node positioned to the left of the root
+* Right Child - The node positioned to the right of the root
+* Edge - The link between two nodes
+* Leaf - The node that does not contain either a left child or a right child node
+* Height - Determined by the number of edges from the root to the bottom-most node
 
 ## Visual Example
 ![Example of Tree Structure](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-15/resources/images/BinaryTree1.PNG)
