@@ -6,13 +6,13 @@
 
 ## Authentication and Access Control
 * Spring Security has architecture designed to separate authentication from authorization with strategies and extension points for both
+
 ### Authentication
 * AuthenticationManager is the main strategy interface
 1) returns an Authentication if it can verify that the input represents a valid principal
 2) throws an AuthenticationException if it cannot verify that the input represents an invalid principal
 3) returns null if it cannot decide
-* is a runtime exception, usually handled by an application, not caught and handled by user code
-* 
+
 ````
 public interface AuthenticationManager {
 
@@ -21,6 +21,25 @@ public interface AuthenticationManager {
 
 }
 ````
+
+* is a runtime exception, usually handled by an application, not caught and handled by user code
+* commonly used implementation: ProviderManager which delegates to a chain of AuthenticationProvider instances
+* AuthenticationProvider is like AuthenticationManager with extra method to allow caller to query if it supports a given Authentication type:
+
+````
+public interface AuthenticationProvider {
+
+	Authentication authenticate(Authentication authentication)
+			throws AuthenticationException;
+
+	boolean supports(Class<?> authentication);
+
+}
+````
+
+* Class<?> argument in the supports() method <=> Class<? extents Authentication>
+* only asked if it supports something that will be passed into the authenticate() method
+* 
 
 ### Authorization (access control)
 
