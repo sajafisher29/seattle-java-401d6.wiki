@@ -48,7 +48,23 @@ public interface AuthenticationProvider {
 ![An AuthenticationManager hierarchy using ProviderManager](https://github.com/spring-guides/top-spring-security-architecture/raw/master/images/authentication.png)
 
 #### Customizing Authentication Managers
-* 
+* Spring Security has configuration helpers to get common authentication manager features set up in the application
+* most commonly used is AuthenticationManagerBuilder, valuable for setting up in-memory, JDBC, LDAP user details, adding custom UserDetailsService
+* application configuring global 'parent' AuthenticationManager:
+````
+@Configuration
+public class ApplicationSecurity extends WebSecurityConfigurerAdapter {
+
+   ... // web stuff here
+
+  @Autowired
+  public void initialize(AuthenticationManagerBuilder builder, DataSource dataSource) {
+    builder.jdbcAuthentication().dataSource(dataSource).withUser("dave")
+      .password("secret").roles("USER");
+  }
+
+}
+````
 
 ### Authorization (access control)
 
