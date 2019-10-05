@@ -39,6 +39,15 @@ public interface AuthenticationProvider {
 
 * Class<?> argument in the supports() method <=> Class<? extents Authentication>
 * only asked if it supports something that will be passed into the authenticate() method
+* ProviderManager can support multiple, different authentication mechanisms in the same application by delegating to a chain of AuthenticationProviders
+* if a ProviderManager doesn't recognize an Authentication instance type it will be skipped
+* ProviderManager has optional parent to consult if all providers return null. If the parent is not available then null Authentication results in AuthenticationException
+* logical groups of protected resources within an application can each have a dedicated AuthenticationManager, often a ProviderManager with a shared parent
+* the parent is then a 'global' resource, acting as a fallback for all providers
+
+![An AuthenticationManager hierarchy using ProviderManager](https://github.com/spring-guides/top-spring-security-architecture/raw/master/images/authentication.png)
+
+#### Customizing Authentication Managers
 * 
 
 ### Authorization (access control)
