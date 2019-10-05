@@ -5,8 +5,24 @@
 * Principles discussed can be applied to applications that do not use Spring Boot
 
 ## Authentication and Access Control
+* Spring Security has architecture designed to separate authentication from authorization with strategies and extension points for both
+### Authentication
+* AuthenticationManager is the main strategy interface
+1) returns an Authentication if it can verify that the input represents a valid principal
+2) throws an AuthenticationException if it cannot verify that the input represents an invalid principal
+3) returns null if it cannot decide
+* is a runtime exception, usually handled by an application, not caught and handled by user code
+* 
+````
+public interface AuthenticationManager {
 
+  Authentication authenticate(Authentication authentication)
+    throws AuthenticationException;
 
+}
+````
+
+### Authorization (access control)
 
 
 ## References
