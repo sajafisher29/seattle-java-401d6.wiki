@@ -37,7 +37,7 @@
   3. Less collisions: Avoid collisions as much as possible. 
 
 # Collision Reduction Techniques
-*Additional maintenance of the hashtable's performance can be done with collision resolution techniques. 
+Additional maintenance of the hashtable's performance can be done with collision resolution techniques. 
   1. LinkedList: Each index in the array is a LinkedList that can stored any key/value pairs collided at that index
   2. Open Addressing: All data is stored in the array with no additional layer of data structure. If there is a collision at the hashed index the method proceeds with a defined probe sequence until it finds an unoccupied index."Open addressing" refers to the location of the element not being determined by its hash value.  
      * Linear Probing: Fixed interval for successive probes.  
@@ -49,6 +49,8 @@
 * Larger array => more buckets -> decreased chance of collisions but may have extra empty space
 * Smaller array => less buckets -> increased chance of collisions
 * Load factor calculates how full the hash table is and allows the hash table to recognize when it is too full in order to add buckets to accommodate more data 
+* Load factor => n elements & array size of b => n/b elements/index.
+* Default load factor in Java before array is resized is .75. 
 
 # Storage in the Array
 * Insert each key/value into the array at the hashed index.
@@ -102,4 +104,3 @@ Accepts a key as a string, conducts hash, then returns the index of the array wh
 # Resources
 * https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-30/resources/Hashtables.html
 * https://www.hackerearth.com/practice/data-structures/hash-tables/basics-of-hash-tables/tutorial/
-* 
