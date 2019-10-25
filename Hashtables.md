@@ -6,9 +6,9 @@
 * The hash code is used again to read from the hash map. Running the key through the hash code returns a number equal to the array index where the key/value are stored.
 
 # Terminology
-1. **Hash **- Result of algorithm taking incoming string and converting it into a value that could be used for either security or some other purpose. Used in hashtable to determine the index of the array.
-2. **Buckets **- What is contained in each index of the array of the hashtable. Each indicie is a bucket. An indicie could potentially contain multiple key/value pairs if a collision occurs. This is solved by storing key/value pairs within a LinkedList within the bucket.
-3. **Collisions **- What happens when more than one key gets hashed to the same location of the hashtable.
+1. **Hash** - Result of algorithm taking incoming string and converting it into a value that could be used for either security or some other purpose. Used in hashtable to determine the index of the array.
+2. **Buckets** - What is contained in each index of the array of the hashtable. Each indicie is a bucket. An indicie could potentially contain multiple key/value pairs if a collision occurs. This is solved by storing key/value pairs within a LinkedList within the bucket.
+3. **Collisions** - What happens when more than one key gets hashed to the same location of the hashtable.
     * Occurs when more than one key hashes to the same index.
     * A 'perfect hash' will never have collisions.
     * Worst case scenario: Every key hashes into the same index.
@@ -24,34 +24,38 @@
 * Ideal when quick lookups are required.
 * Can contrast this to using a for loop to find the key -> takes O(n)
 
-# Structure
-## Hashing
+#Hashing
 * Turns a key into an integer.
 * Important that hash codes are deterministic -> their output is solely determined by their input.
 * Should never be random.
 * A key should return the same hashed integer every time.
-## Creating a Hash
+
+# Creating a Hash
 * Traditionally created from an array of a size appropriate to the data being worked with.
 * Design a logic flow to turn the key into a numeric value. Ex:
   1. Add or multiply all the ASCII values together.
   2. Multiply it by a prime number such as 599.
   3. Always ends using modulo to get the remainder of the result, when divided by the chosen total size of the array.
-## Computing the Load Factor
+
+# Computing the Load Factor
 * Larger array => more buckets -> decreased chance of collisions but may have extra empty space
 * Smaller array => less buckets -> increased chance of collisions
 * Load factor calculates how full the hash table is and allows the hash table to recognize when it is too full in order to add buckets to accommodate more data 
-## Storage in the Array
+
+# Storage in the Array
 * Insert each key/value into the array at the hashed index.
 * Each index of the array can hold many types of values. The trick is how the values are stored in comparison to efficiency.
 * Each index of the array contain “buckets”. 
 * Each “bucket” holds one key/value pair combination. 
 * Buckets start null -> empty. The hash table overwrites its value once a key generates a hashCode that corresponds with its index in the array.  
-### Hash maps do this to store values:
+
+## Hash maps do this to store values:
 1. Accept a key
 2. Hash the key
 3. Use modulus to convert the hash into an array index
 4. Store the key with the value by appending both to the end of a linked list
-### Hash maps do this to read values:
+
+## Hash maps do this to read values:
 1. Accept a key
 2. Hash the key
 3. Use modulus to convert the hash into an array index
