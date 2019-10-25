@@ -1,9 +1,12 @@
 # What is a Hashtable?
-* Data structure that utilize key value pairs. Every Node or Bucket has a key and a value. The key and value are always stored together.
+* Data structure/technique that utilizes key/value pairs to uniquely identify a specific object from a group of similar objects. Every Node or Bucket in the table can hold key/value pairs. The key and value are always stored together.
 * Ability to store the key into this data structure, and quickly retrieve the value. Done through a hash. 
 * A hash is the ability to encode the key that will eventually map to a specific location in the data structure that can be looked at directly to retrieve the value.
 * The hash method takes a key and returns an integer. That integer determines the placement of the key/value in the array.
 * The hash code is used again to read from the hash map. Running the key through the hash code returns a number equal to the array index where the key/value are stored.
+* Hashing the key gives a determination of the exact location where its value is stored leading to O(1) time complexity. 
+* Ideal when quick lookups are required.
+* Can contrast this to using a for loop to find the key -> takes O(n)
 
 # Terminology
 1. **Hash** - Result of algorithm taking incoming string and converting it into a value that could be used for either security or some other purpose. Used in hashtable to determine the index of the array.
@@ -17,12 +20,9 @@
     * Key/Values from collisions are stored in nodes of the LinkedList within the correct index bucket.
 
 # Best Uses
-1. Holding unique values
-2. Dictionary
-3. Library
-* Hashing the key gives a determination of the exact location where its value is stored leading to O(1) time complexity. 
-* Ideal when quick lookups are required.
-* Can contrast this to using a for loop to find the key -> takes O(n)
+* Holding unique values
+* Dictionaries
+* Libraries
 
 # Hashing
 * Turns a key into an integer.
@@ -31,13 +31,18 @@
 * A key should return the same hashed integer every time.
 
 # Creating a Hash
-* Traditionally created from an array of a size appropriate to the data being worked with.
+* Created based on an array of a size appropriate to the data being worked with.
 * Design a logic flow to turn the key into a numeric value. Ex:
   1. Add or multiply all the ASCII values together.
   2. Multiply it by a prime number such as 599.
   3. Always ends using modulo to get the remainder of the result, when divided by the chosen total size of the array.
+* To achieve a good hashing mechanism design it with these basic requirements:
+  1. Easy to compute: Should not become an algorithm in itself.
+  2. Uniform distribution: Should not result in clustering.
+  3. Less collisions: Avoid collisions as much as possible. *Additional maintenance of the hashtable's performance can be done with collision resolution techniques.*
 
 # Computing the Load Factor
+* Goal is to distribute entries uniformly across an array
 * Larger array => more buckets -> decreased chance of collisions but may have extra empty space
 * Smaller array => less buckets -> increased chance of collisions
 * Load factor calculates how full the hash table is and allows the hash table to recognize when it is too full in order to add buckets to accommodate more data 
@@ -63,6 +68,7 @@
 5. Search through the bucket's LinkedList looking for a node with a key/value pair that matches the key given
 
 # Internal Methods
+* Hash functions are any function used to map a data set of an arbitrary size to a data set of a fixed size. Values returned are called hash values, hash codes, hash sums, hashes.
 ## Add()
 When adding a new key/value pair to a hashtable:
 1. Send key to GetHash method
@@ -79,3 +85,8 @@ Accepts a key and returns a Boolean if that key exists inside the hashtable. Bes
 
 ## GetHash()
 Accepts a key as a string, conducts hash, then returns the index of the array where the key/value should be placed.
+
+# Resources
+* https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-30/resources/Hashtables.html
+* https://www.hackerearth.com/practice/data-structures/hash-tables/basics-of-hash-tables/tutorial/
+* 
