@@ -39,10 +39,10 @@
 # Collision Reduction Techniques
 *Additional maintenance of the hashtable's performance can be done with collision resolution techniques. 
   1. LinkedList: Each index in the array is a LinkedList that can stored any key/value pairs collided at that index
-  2. Open Addressing: All data is stored in the array with no additional layer of data structure. If there is a collision at the hashed index the method proceeds with a defined probe sequence until it finds an unoccupied index."Open addressing" refers to the location of the element not being determined by its hash value. 
-    * Linear Probing: Fixed interval for successive probes
-    * Quadratic Probing: Traversal interval is computed by adding the successive value of an arbitrary polynomial in the original hash index.
-    * Double Hashing: Traversal interval is computer using two hash functions.
+  2. Open Addressing: All data is stored in the array with no additional layer of data structure. If there is a collision at the hashed index the method proceeds with a defined probe sequence until it finds an unoccupied index."Open addressing" refers to the location of the element not being determined by its hash value.  
+    * Linear Probing: Fixed interval for successive probes.  
+    * Quadratic Probing: Traversal interval is computed by adding the successive value of an arbitrary polynomial in the original hash index.  
+    * Double Hashing: Traversal interval is computer using two hash functions.  
 
 # Computing the Load Factor
 * Goal is to distribute entries uniformly across an array
