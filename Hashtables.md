@@ -19,11 +19,6 @@
     * Solved by changing the initial state of the buckets to a LinkedList.
     * Key/Values from collisions are stored in nodes of the LinkedList within the correct index bucket.
 
-# Best Uses
-* Holding unique values
-* Dictionaries
-* Libraries
-
 # Hashing
 * Turns a key into an integer.
 * Important that hash codes are deterministic -> their output is solely determined by their input.
@@ -39,7 +34,15 @@
 * To achieve a good hashing mechanism design it with these basic requirements:
   1. Easy to compute: Should not become an algorithm in itself.
   2. Uniform distribution: Should not result in clustering.
-  3. Less collisions: Avoid collisions as much as possible. *Additional maintenance of the hashtable's performance can be done with collision resolution techniques.*
+  3. Less collisions: Avoid collisions as much as possible. 
+
+# Collision Reduction Techniques
+*Additional maintenance of the hashtable's performance can be done with collision resolution techniques. 
+  1. LinkedList: Each index in the array is a LinkedList that can stored any key/value pairs collided at that index
+  2. Open Addressing: All data is stored in the array with no additional layer of data structure. If there is a collision at the hashed index the method proceeds with a defined probe sequence until it finds an unoccupied index."Open addressing" refers to the location of the element not being determined by its hash value. 
+    * Linear Probing: Fixed interval for successive probes
+    * Quadratic Probing: Traversal interval is computed by adding the successive value of an arbitrary polynomial in the original hash index.
+    * Double Hashing: Traversal interval is computer using two hash functions.
 
 # Computing the Load Factor
 * Goal is to distribute entries uniformly across an array
@@ -85,6 +88,16 @@ Accepts a key and returns a Boolean if that key exists inside the hashtable. Bes
 
 ## GetHash()
 Accepts a key as a string, conducts hash, then returns the index of the array where the key/value should be placed.
+
+# Applications
+* Holding unique values
+* Dictionaries
+* Libraries
+* Associative arrays: Commonly used to implement various types of in-memory tables. Used to implement associative arrays (arrays whose indices are arbitrary strings or other complicated objects).
+* Database indexing: Used as disk-based data structures and database indices (such as in dbm).
+* Caches: Used to implement caches (i.e. auxiliary data tables) that are used to speed up the access to data, which is primarily stored in slower media.
+* Object representation: Several dynamic languages, such as Perl, Python, JavaScript, and Ruby use hash tables to implement objects.
+* Hash Functions are used in various algorithms to make their computing faster.
 
 # Resources
 * https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-30/resources/Hashtables.html
