@@ -1,5 +1,5 @@
 # What is a Hashtable?
-* Data structure that utilize key value pairs. Every Node or Bucket has a key and a value.
+* Data structure that utilize key value pairs. Every Node or Bucket has a key and a value. The key and value are always stored together.
 * Ability to store the key into this data structure, and quickly retrieve the value. Done through a hash. 
 * A hash is the ability to encode the key that will eventually map to a specific location in the data structure that can be looked at directly to retrieve the value.
 * The hash method takes a key and returns an integer. That integer determines the placement of the key/value in the array.
@@ -7,8 +7,14 @@
 
 # Terminology
 1. **Hash **- Result of algorithm taking incoming string and converting it into a value that could be used for either security or some other purpose. Used in hashtable to determine the index of the array.
-2. **Buckets **- What is contained in each index of the array of the hashtable. Each indicie is a bucket. An indicie could potentially contain multiple key/value pairs if a collision occurs.
-3. **Collisions **- What happens when more than one key gets hashed to the same location of the hashtable.  
+2. **Buckets **- What is contained in each index of the array of the hashtable. Each indicie is a bucket. An indicie could potentially contain multiple key/value pairs if a collision occurs. This is solved by storing key/value pairs within a LinkedList within the bucket.
+3. **Collisions **- What happens when more than one key gets hashed to the same location of the hashtable.
+  * Occurs when more than one key hashes to the same index.
+  * A 'perfect hash' will never have collisions.
+  * Worst case scenario: Every key hashes into the same index.
+  * Multiple calls of .Add(key, value) to the same index would overwrite each other and key/values would be lost.
+  * Solved by changing the initial state of the buckets to a LinkedList.
+  * Key/Values from collisions are stored in nodes of the LinkedList within the correct index bucket.
 
 # Best Uses
 1. Holding unique values
@@ -29,10 +35,18 @@
 * Design a logic flow to turn the key into a numeric value. Ex:
   1. Add or multiply all the ASCII values together.
   2. Multiply it by a prime number such as 599.
-  3. Use modulo to get the remainder of the result, when divided by the chosen total size of the array.
+  3. Always ends using modulo to get the remainder of the result, when divided by the chosen total size of the array.
 ## Storage in the Array
 * Insert each key/value into the array at the hashed index.
 * Each index of the array can hold many types of values. The trick is how the values are stored in comparison to efficiency.
 * Each index of the array contain “buckets”. 
 * Each “bucket” holds one key/value pair combination. 
-* Buckets start null -> empty. The hash table overwrites its value once a key generates a hashCode that corresponds with its index in the array.
+* Buckets start null -> empty. The hash table overwrites its value once a key generates a hashCode that corresponds with its index in the array.  
+### Hash maps do this to store values:
+1. Accept a key
+2. Hash the key
+3. Use modulus to convert the hash into an array index
+4. Store the key with the value by appending both to the end of a linked list
+### Hash maps do this to read values:
+## Collisions
+
