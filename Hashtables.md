@@ -36,6 +36,10 @@
   1. Add or multiply all the ASCII values together.
   2. Multiply it by a prime number such as 599.
   3. Always ends using modulo to get the remainder of the result, when divided by the chosen total size of the array.
+## Computing the Load Factor
+* Larger array => more buckets -> decreased chance of collisions but may have extra empty space
+* Smaller array => less buckets -> increased chance of collisions
+* Load factor calculates how full the hash table is and allows the hash table to recognize when it is too full in order to add buckets to accommodate more data 
 ## Storage in the Array
 * Insert each key/value into the array at the hashed index.
 * Each index of the array can hold many types of values. The trick is how the values are stored in comparison to efficiency.
