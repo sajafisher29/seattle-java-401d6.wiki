@@ -9,12 +9,12 @@
 1. **Hash **- Result of algorithm taking incoming string and converting it into a value that could be used for either security or some other purpose. Used in hashtable to determine the index of the array.
 2. **Buckets **- What is contained in each index of the array of the hashtable. Each indicie is a bucket. An indicie could potentially contain multiple key/value pairs if a collision occurs. This is solved by storing key/value pairs within a LinkedList within the bucket.
 3. **Collisions **- What happens when more than one key gets hashed to the same location of the hashtable.
-  * Occurs when more than one key hashes to the same index.
-  * A 'perfect hash' will never have collisions.
-  * Worst case scenario: Every key hashes into the same index.
-  * Multiple calls of .Add(key, value) to the same index would overwrite each other and key/values would be lost.
-  * Solved by changing the initial state of the buckets to a LinkedList.
-  * Key/Values from collisions are stored in nodes of the LinkedList within the correct index bucket.
+    * Occurs when more than one key hashes to the same index.
+    * A 'perfect hash' will never have collisions.
+    * Worst case scenario: Every key hashes into the same index.
+    * Multiple calls of .Add(key, value) to the same index would overwrite each other and key/values would be lost.
+    * Solved by changing the initial state of the buckets to a LinkedList.
+    * Key/Values from collisions are stored in nodes of the LinkedList within the correct index bucket.
 
 # Best Uses
 1. Holding unique values
@@ -48,5 +48,8 @@
 3. Use modulus to convert the hash into an array index
 4. Store the key with the value by appending both to the end of a linked list
 ### Hash maps do this to read values:
-## Collisions
-
+1. Accept a key
+2. Hash the key
+3. Use modulus to convert the hash into an array index
+4. Use the array index to access bucket at that array index
+5. Search through the bucket's LinkedList looking for a node with a key/value pair that matches the key given
