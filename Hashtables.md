@@ -24,7 +24,7 @@
 * Ideal when quick lookups are required.
 * Can contrast this to using a for loop to find the key -> takes O(n)
 
-#Hashing
+# Hashing
 * Turns a key into an integer.
 * Important that hash codes are deterministic -> their output is solely determined by their input.
 * Should never be random.
@@ -61,3 +61,21 @@
 3. Use modulus to convert the hash into an array index
 4. Use the array index to access bucket at that array index
 5. Search through the bucket's LinkedList looking for a node with a key/value pair that matches the key given
+
+# Internal Methods
+## Add()
+When adding a new key/value pair to a hashtable:
+1. Send key to GetHash method
+2. Go to index calculated
+3. If bucket at index contains key/value(s)
+    * Add key/value if empty
+    * If not empty add new key/value pair to the data structure within that bucket
+
+## Find()
+Takes in key, gets Hash, goes to the index location specified. Iterates through the bucket at the index location, sees if the key exists, and returns the value.
+
+## Contains()
+Accepts a key and returns a Boolean if that key exists inside the hashtable. Best way is to have the contains call GetHash and check the hashtable if the key exists in the table given the index returned.
+
+## GetHash()
+Accepts a key as a string, conducts hash, then returns the index of the array where the key/value should be placed.
