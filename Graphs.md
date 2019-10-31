@@ -117,9 +117,46 @@ and an adjacency list including both the weight and name of the adjacent vertex:
     3. Dequeue the first node from the queue
     4. If the Dequeue‘d node has unvisited child nodes, mark the unvisited children as visited and re-insert them back into the queue  
 * Visual below shows levels in which the nodes will be added to the queue
-    * Root node is A, it will look the nodes that are only 1 away from the root: C,E, & B.
+    * Root node is A, it will look the nodes that are only 1 away from the root: C,E, & B
     * Next it will look at the nodes that are 2 away from the root: F, G, & D
     * Follow this pattern until reaches the end of the graph and all nodes have been visited  
 
 ![Breadth First Traversal](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-35/resources/assets/BreadthFirst.PNG)  
 
+* Breadth First Traversal code:
+    1. Declare starting node (or root) is Node A
+    2. Enqueue the root
+    3. Enter a while loop. Want loop to run until there are no more nodes in queue
+    4. Once in while loop, Dequeue front node and check for children
+    5. If children exist mark each one as visited 
+        * By marking each child node as visited, won’t accidentally push  into an infinite loop if the graph is cyclic
+        * Place any children that have not yet been visited into the queue
+    6. Process will continue until queue is empty
+    7. Once while loop breaks, return the order list
+        * Order list will contain, in order, of all the nodes traversed  
+
+````
+public List<Node> BreadthFirst(Node root)
+{
+    List<Node> order = new List<Node>();
+    Queue<Node> breadth = new Queue<Node>();
+    breadth.Enqueue(root);
+
+    while (breadth.TryPeek(out root))
+    {
+        Node front = breadth.Dequeue();
+        order.Add(front);
+
+        foreach (Node child in front.Children)
+        {
+            if(!child.Visited)
+            {
+                child.Visited = true;
+                breadth.Enqueue(child);
+            }
+        }
+    }
+
+    return order;
+}
+````
