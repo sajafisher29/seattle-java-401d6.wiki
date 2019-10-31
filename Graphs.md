@@ -95,4 +95,24 @@ will create an adjacency list of:
 * Graph with numbers assigned to its edges
 * When representing a weighted graph in a matrix:
     * Set the element in 2D array to represent the actual weight between the two paths
-    * If no connection between the two vertices -> put a 0 (some people use the infinity sign instead)
+    * If no connection between the two vertices -> put a 0 (some people use the infinity sign instead)  
+
+![Weighted Graph](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-35/resources/assets/weightGraph.PNG)  
+will create a weight matrix of:  
+![Weight Matrix](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-35/resources/assets/weightMatrix.PNG)  
+and an adjacency list including both the weight and name of the adjacent vertex:  
+![Adjacency List](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-35/resources/assets/weightList.PNG)  
+
+# Traversals
+## Breadth First
+* Start at a specific vertex/node specified when calling BreadthFirst() 
+* Similar to traversing a tree, with the exception that graphs can have cycles
+* When a graph to be traversed has cycles -> possibility to be in an infinite loop -> would be bad
+* To prevent possibility of infinite loop -> flag that specifies vertex has been visited
+* Set flag from false to true at visit
+* Breadth first traversal: visit all the nodes that are closest to the root as possible. From there traverse outwards, level by level, until all the vertices/nodes have been visited
+* Breadth first traversal algorithm:
+    1. Enqueue the declared start node into the Queue
+    2. Create a loop that will run while the node still has nodes present
+    3. Dequeue the first node from the queue
+    4. If the Dequeue‘d node has unvisited child nodes, mark the unvisited children as visited and re-insert them back into the queue
