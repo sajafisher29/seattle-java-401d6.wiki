@@ -62,16 +62,31 @@ A graph is a non-linear data structure that can be looked at as a collection of 
 * Elements of both the column and the row must add up:
     * 1 if there is an edge that connects the two
     * zero if there isn’t a connection
-* In the example below:
-    * Vertex A connects to both Vertex D and Vertex C -> place a 1 in the position of (a,c) and (a,d)
-    * Follow the same pattern for the other vertex’s and where they are connected
-    * Place a 0 where there is not an edge/connection between the vertex’s
 * Sparse graph -> very few connections
 * Dense graph -> many connections
 * Undirected graphs will always be symmetric
-* Directed graphs will not always be symmetric  
+* Directed graphs will not always be symmetric
+* In the example below:
+    * Vertex A connects to both Vertex D and Vertex C -> place a 1 in the position of (a,c) and (a,d)
+    * Follow the same pattern for the other vertex’s and where they are connected
+    * Place a 0 where there is not an edge/connection between the vertex’s  
 
 ![Undirected Graph](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-35/resources/assets/UndirectedGraph.PNG)  
 will create an adjacency matrix of:  
 ![Adjacency Matrix](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-35/resources/assets/AdjMatrix.PNG)
 
+## Adjacency List
+* Most common way to represent graphs
+* Collection of linked lists or array that lists all of the other vertices that are connected
+* Make it easy to view if one vertices connects to another
+* In the example below:
+    * Vertex A has an edge to both Vertex C and Vertex D -> place both Vertex C and Vertex D in the adjacency list
+    * Only place the vertices that are connected in the list
+    * If there is no connection between the vertices, they are not listed
+    * The visual is depicting a Linked List or could be made an array of arrays
+    * Each index or node (depending on the data structure choosen to represent the adjacency list) will be a vertex within the graph
+    * Add an edge -> find the appropriate vertices in the data structure and add it to the appropriate location  
+
+![Undirected Graph](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-35/resources/assets/UndirectedGraph.PNG)  
+will create an adjacency list of:  
+![Adjacency List](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-35/resources/assets/AdjList.PNG)  
