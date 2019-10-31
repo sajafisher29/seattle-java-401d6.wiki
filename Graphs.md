@@ -50,3 +50,19 @@ A graph is a non-linear data structure that can be looked at as a collection of 
 * Directed graph without cycles  
 * A directed acyclic graph is also called a DAG, can be represented as a tree
 ![Examples of Acyclic Graphs](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-35/resources/assets/threeAcyclic.png)
+
+# Graph Representation
+1. Adjacency Matrix
+2. Adjacency List
+
+## Adjacency Matrix
+* Represented through a 2-dimensional array. 
+* n vertices = n x n Boolean matrix
+* Each Row and column represents each vertex of the data structure
+* Elements of both the column and the row must add up:
+    * 1 if there is an edge that connects the two
+    * zero if there isn’t a connection  
+![Undirected Graph](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-35/resources/assets/UndirectedGraph.PNG)
+will create an adjacency matrix of:
+![Adjacency Matrix](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-35/resources/assets/AdjMatrix.PNG)
+
