@@ -79,14 +79,20 @@ will create an adjacency matrix of:
 * Most common way to represent graphs
 * Collection of linked lists or array that lists all of the other vertices that are connected
 * Make it easy to view if one vertices connects to another
+* Only place the vertices that are connected in the list
+* If there is no connection between the vertices, they are not listed
+* The visual is depicting a Linked List or could be made an array of arrays
+* Each index/node (depending on array/linkedlist) will be a vertex within the graph
+* Add an edge -> find the appropriate vertices in the data structure and add it to the appropriate location
 * In the example below:
-    * Vertex A has an edge to both Vertex C and Vertex D -> place both Vertex C and Vertex D in the adjacency list
-    * Only place the vertices that are connected in the list
-    * If there is no connection between the vertices, they are not listed
-    * The visual is depicting a Linked List or could be made an array of arrays
-    * Each index or node (depending on the data structure choosen to represent the adjacency list) will be a vertex within the graph
-    * Add an edge -> find the appropriate vertices in the data structure and add it to the appropriate location  
-
+    * Vertex A has an edge to both Vertex C and Vertex D -> place both Vertex C and Vertex D in the adjacency list  
+      
 ![Undirected Graph](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-35/resources/assets/UndirectedGraph.PNG)  
 will create an adjacency list of:  
 ![Adjacency List](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-35/resources/assets/AdjList.PNG)  
+
+# Weighted Graphs
+* Graph with numbers assigned to its edges
+* When representing a weighted graph in a matrix:
+    * Set the element in 2D array to represent the actual weight between the two paths
+    * If no connection between the two vertices -> put a 0 (some people use the infinity sign instead)
