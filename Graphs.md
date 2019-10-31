@@ -111,8 +111,10 @@ and an adjacency list including both the weight and name of the adjacent vertex:
 * To prevent possibility of infinite loop -> flag that specifies vertex has been visited
 * Set flag from false to true at visit
 * Breadth first traversal: visit all the nodes that are closest to the root as possible. From there traverse outwards, level by level, until all the vertices/nodes have been visited
+* If there are any disconnected nodes (islands) with the graph data structure, they will not be traversed
+* Breadth-first only outputs the nodes that are connected in some relation to the root passed in
 * Breadth first traversal algorithm:
-    1. Enqueue the declared start node into the Queue
+    1. Enqueue the declared start node (root) into the Queue
     2. Create a loop that will run while the node still has nodes present
     3. Dequeue the first node from the queue
     4. If the Dequeue‘d node has unvisited child nodes, mark the unvisited children as visited and re-insert them back into the queue  
@@ -159,4 +161,16 @@ public List<Node> BreadthFirst(Node root)
 
     return order;
 }
-````
+````  
+
+## Depth First
+* Different approach using a Stack
+* The algorithm for a depth first traversal is as follows:
+    1. Push root node into the stack
+    2. Start while loop while the stack is not empty
+    3. Peek at top node in the stack
+    4. If top node has unvisited children, mark top node as visited, and Push any unvisited children back into stack
+    5. If top node does not have any unvisited children, Pop node off the stack
+    6. Repeat until stack is empty
+
+![Depth First Traversal](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-35/resources/assets/Depth1.PNG)
