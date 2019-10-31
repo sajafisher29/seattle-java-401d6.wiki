@@ -115,4 +115,11 @@ and an adjacency list including both the weight and name of the adjacent vertex:
     1. Enqueue the declared start node into the Queue
     2. Create a loop that will run while the node still has nodes present
     3. Dequeue the first node from the queue
-    4. If the Dequeue‘d node has unvisited child nodes, mark the unvisited children as visited and re-insert them back into the queue
+    4. If the Dequeue‘d node has unvisited child nodes, mark the unvisited children as visited and re-insert them back into the queue  
+* Visual below shows levels in which the nodes will be added to the queue
+    * Root node is A, it will look the nodes that are only 1 away from the root: C,E, & B.
+    * Next it will look at the nodes that are 2 away from the root: F, G, & D
+    * Follow this pattern until reaches the end of the graph and all nodes have been visited  
+
+![Breadth First Traversal](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-35/resources/assets/BreadthFirst.PNG)  
+
