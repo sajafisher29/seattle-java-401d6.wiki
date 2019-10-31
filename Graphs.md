@@ -61,8 +61,17 @@ A graph is a non-linear data structure that can be looked at as a collection of 
 * Each Row and column represents each vertex of the data structure
 * Elements of both the column and the row must add up:
     * 1 if there is an edge that connects the two
-    * zero if there isn’t a connection  
-![Undirected Graph](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-35/resources/assets/UndirectedGraph.PNG)
-will create an adjacency matrix of:
+    * zero if there isn’t a connection
+* In the example below:
+    * Vertex A connects to both Vertex D and Vertex C -> place a 1 in the position of (a,c) and (a,d)
+    * Follow the same pattern for the other vertex’s and where they are connected
+    * Place a 0 where there is not an edge/connection between the vertex’s
+* Sparse graph -> very few connections
+* Dense graph -> many connections
+* Undirected graphs will always be symmetric
+* Directed graphs will not always be symmetric  
+
+![Undirected Graph](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-35/resources/assets/UndirectedGraph.PNG)  
+will create an adjacency matrix of:  
 ![Adjacency Matrix](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-35/resources/assets/AdjMatrix.PNG)
 
