@@ -17,8 +17,8 @@ A graph is a non-linear data structure that can be looked at as a collection of 
 * A graph where every edge is directed
 * Unlike an undirected graph, a Digraph has direction
 * Each node is directed at another node with a specific requirement of what node should be referenced next
-* Has arrows pointing to specific nodes
-[Directed Graph](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-35/resources/assets/UndirectedGraph.PNG)
+* Has arrows pointing to specific nodes  
+![Directed Graph](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-35/resources/assets/UndirectedGraph.PNG)
 
 # Complete vs Connected vs Disconnected
 
