@@ -11,19 +11,42 @@ A graph is a non-linear data structure that can be looked at as a collection of 
 ## Undirected Graphs
 * A graph where each edge is undirected or bi-directional
 * This means that the undirected graph does not move in any direction
-* The connection is bi-directional
+* The connection is bi-directional  
+![Undirected Graph](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-35/resources/assets/UndirectedGraph.PNG)
 
 ## Directed Graphs (Digraph)
 * A graph where every edge is directed
 * Unlike an undirected graph, a Digraph has direction
 * Each node is directed at another node with a specific requirement of what node should be referenced next
 * Has arrows pointing to specific nodes  
-![Directed Graph](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-35/resources/assets/UndirectedGraph.PNG)
+![Directed Graph](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-35/resources/assets/DirectedGraph.PNG)
 
 # Complete vs Connected vs Disconnected
 
 ## Complete Graphs
-* Each node is connected to all other nodes
+* Each node is connected to all other nodes  
+![Complete Graph](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-35/resources/assets/CompleteGraph.PNG)
 
 ## Connected Graphs
-* 
+* All of vertices/nodes have at least one edge
+* A Tree is a form of a connected graph  
+![Connected Graph](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-35/resources/assets/ConnectedGraph.PNG)
+
+## Disconnected Graphs
+* Some vertices may not have edges
+* It is possible to have standalone nodes or edges, these are known as islands  
+![Disconnected Graph](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-35/resources/assets/DisconnectedGraph.PNG)
+
+# Acyclic vs Cyclic
+* Cycle: 
+    * path of a positive length that starts and ends at the same vertex
+    * when a node can be traversed and potentially end up back at itself  
+
+## Cyclic Graphs
+* Directed graph with cycles  
+![Examples of Cyclic Graphs](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-35/resources/assets/cyclic.PNG)
+
+## Acyclic Graphs
+* Directed graph without cycles  
+* A directed acyclic graph is also called a DAG, can be represented as a tree
+![Examples of Acyclic Graphs](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-35/resources/assets/threeAcyclic.png)
