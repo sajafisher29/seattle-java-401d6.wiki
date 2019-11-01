@@ -194,7 +194,7 @@ Example:
 
 8. Node H has a child, wrap up the traversal by visiting Node F:  
 
-![Depth First Traversal In Action 4](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-35/resources/assets/depthTrav5.PNG)  
+![Depth First Traversal In Action 4](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-35/resources/assets/depthTrav5.PNG =250x)  
 
 9. Node F gets popped off the stack since it has no children.
 10. All three children of Node D have been visited so it also gets Popped off the stack.
