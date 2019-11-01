@@ -171,6 +171,34 @@ public List<Node> BreadthFirst(Node root)
     3. Peek at top node in the stack
     4. If top node has unvisited children, mark top node as visited, and Push any unvisited children back into stack
     5. If top node does not have any unvisited children, Pop node off the stack
-    6. Repeat until stack is empty
+    6. Repeat until stack is empty  
 
-![Depth First Traversal](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-35/resources/assets/Depth1.PNG)
+Example:
+![Depth First Traversal](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-35/resources/assets/Depth1.PNG)  
+
+1. Look at the root. Look at all of (root) Node A’s children (Node B and Node D). Since Node B is first, notice it has not been visited, Push it into the stack.
+2. Before looking at rest of Node A’s children, look at children of Node B. Start visiting children that haven’t yet been visited.
+3. Node C then gets Pushed into the stack.
+4. By Node G, the data structure is:  
+
+![Depth First Traversal In Action 1](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-35/resources/assets/Depth2.PNG)  
+
+5. Moving back up the graph, Pop off stack until reaching a child node that has not been visited. In this example it is Node D, since it is connected to Node B.
+6. The algorithm keeps running and hits Node E:  
+
+![Depth First Traversal In Action 2](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-35/resources/assets/depthTrav3.PNG)  
+
+7. Node D has 3 children. Node E has been visited, so move onto Node H:  
+
+![Depth First Traversal In Action 3](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-35/resources/assets/depthTrav4.PNG)  
+
+8. Node H has a child, wrap up the traversal by visiting Node F:  
+
+![Depth First Traversal In Action 4](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-35/resources/assets/depthTrav5.PNG)  
+
+9. Node F gets popped off the stack since it has no children.
+10. All three children of Node D have been visited so it also gets Popped off the stack.
+11. Finally, Node A gets popped off the stack to complete the algorithm.
+
+# Real World Uses
+GPS and Mapping, Driving Directions, Social Networks, Airline Traffic, Netflix uses graphs for suggestions of products
