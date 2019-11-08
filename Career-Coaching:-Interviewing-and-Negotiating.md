@@ -29,4 +29,5 @@
 * LinkedIn Job Search 
     - Create 2-3 saved searches
     - Only one search should filter by experience level
-    - Entry-level, Associate, Intern
+    - Entry-level, Associate, Intern, Junior
+    - Try to apply to jobs within the 1-15 day range
