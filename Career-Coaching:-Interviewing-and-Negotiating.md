@@ -31,3 +31,21 @@
     - Only one search should filter by experience level
     - Entry-level, Associate, Intern, Junior
     - Try to apply to jobs within the 1-15 day range
+
+# Networking
+* 85%+ jobs for grads come from networking
+* Most jobs are filled before they are posted
+* Start networking before you need it
+* Start with existing base
+* Use a hosting mentality - shake hands
+* Have multiple pitches ready
+* Art of small talk
+    - Ask questions
+    - Find common ground
+    - Reveal something
+    - Look for the passion or problem
+* Who do they know?
+* Always approach with "how can I help?"
+* Get a business card or give one
+* Take notes
+* FOLLOW UP!
