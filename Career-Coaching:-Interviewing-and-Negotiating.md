@@ -58,3 +58,32 @@
 * Taking without giving
 * Prom dance wall (wall flower)
 * Dinner or a bar
+
+## Where do I start?
+* Join associations
+* Join a group
+* Volunteer
+* Informational coffees
+* ... Do things you love
+* Event pages
+
+# Offer Process & Negotiation
+* Research and know the average
+* Know the CF grad average and the market rate
+* Be confident! You have the skills
+* We know how to write clean code
+* Automated testing skills
+* Continuous deployment
+* Writing documentation
+* Gitflow and Code review (and debugging)
+* Teamwork and Leadership
+* Total Remuneration Package
+    - Cash: Variable income, Annual bonus, Special award, Fixed income
+    - Benefits: Social Benefits, Social Security, Public holidays, Corporate Benefits, Supplemental Medical Insurance, Food Allowance, Annual Physical Exam, Paid Annual Leave, In-house medical clinic, Transportation allowance
+    - Additional Rewards: Training, etc
+* RSU's
+* 401k matching
+* Mobile phone bill stipend
+* Relocation assistance
+* If considering a startup, be sure to factor future growth and trajectory before accepting an equity-heavy offer
+* 
