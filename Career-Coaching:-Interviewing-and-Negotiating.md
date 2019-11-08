@@ -10,4 +10,10 @@
 * Big time investment for each posting
 
 # Target Searches
-* 
+* Pick 10-15 companies of interest
+* Vision & Mission
+* Product
+* Clients
+* Marketing
+* LinkedIn
+* Job listing not needed
