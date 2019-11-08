@@ -49,3 +49,12 @@
 * Get a business card or give one
 * Take notes
 * FOLLOW UP!
+
+## What is NOT
+* Not selling
+* Collecting business cards
+* Not being genuine
+* Dismissing someone
+* Taking without giving
+* Prom dance wall (wall flower)
+* Dinner or a bar
