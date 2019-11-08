@@ -86,4 +86,6 @@
 * Mobile phone bill stipend
 * Relocation assistance
 * If considering a startup, be sure to factor future growth and trajectory before accepting an equity-heavy offer
-* 
+
+## Prepare to negotiate
+* Ask Rachel for the slides on this section
